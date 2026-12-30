@@ -1,0 +1,34 @@
+Git >> Version Control
+
+    v1
+    v2
+    v3
+new v4
+
+>> It is distributed (on Cloud)
+>> Collabration
+>> Tracking changes
+>> Recovery
+
+>> for 1st time need to configure github in our machine
+git config --global user.name "AryanTripathi2006"               // to configure username
+git config --global user.email "aryantripathi214@gmail.com"     // to configure user emailid
+
+
+git config --global color.ui auto
+
+
+Mandatory Commands:
+>> git init                                                                         // to create an empty repo for your file
+>> git remote add origin https://github.com/AryanTripathi2006/Web_Dev.git           // to connect your empty repo with git repo
+
+
+
+git pull origin main                                  // whatever is present in git repo will be displayed in this folder also.
+git status                                            // to see what the status of our application. Which files are not present in the repo
+
+git add git.txt                                       // to push a particular file
+git add .                                             // to push all the files.
+git status
+git commit -m "commit message"
+git push
