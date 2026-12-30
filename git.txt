@@ -32,3 +32,8 @@ git add .                                             // to push all the files.
 git status
 git commit -m "commit message"
 git push
+
+git checkout -b "Branchname"                                           // to create a new branch
+git checkout "BranchName"                                              // to switch  the branch
+
+git clone "https://github.com/AryanTripathi2006/Web_Dev.git"           // to copy the whole repo open command prompt and enter the command
